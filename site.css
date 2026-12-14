@@ -1,0 +1,29 @@
+@font-face{font-family:"Karantina";src:url("/fonts/karantina-latin-700.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Karantina";src:url("/fonts/karantina-hebrew-700.woff2") format("woff2");font-weight:700;font-display:swap;unicode-range:U+0590-05FF,U+FB1D-FB4F}
+@font-face{font-family:"Plex";src:url("/fonts/ibm-plex-sans-hebrew-latin-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex";src:url("/fonts/ibm-plex-sans-hebrew-hebrew-400.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0590-05FF,U+FB1D-FB4F}
+@font-face{font-family:"Plex";src:url("/fonts/ibm-plex-sans-hebrew-latin-600.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Plex";src:url("/fonts/ibm-plex-sans-hebrew-hebrew-600.woff2") format("woff2");font-weight:600;font-display:swap;unicode-range:U+0590-05FF,U+FB1D-FB4F}
+:root{--paper:#F6F0E4;--ink:#1E1C22;--blue:#2C47A6;--red:#D9472B;--ochre:#E2A11B;--mute:#5d5866;--rule:#d9cfbd}
+@media (prefers-color-scheme:dark){:root{--paper:#17161b;--ink:#efe8da;--blue:#8fa4f0;--red:#f07a5f;--mute:#a9a2b3;--rule:#3a3742}}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);font:17px/1.65 "Plex",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0;padding:28px 20px 64px}
+main{max-width:720px;margin:0 auto}
+h1,h2{font-family:"Karantina","Plex",system-ui,sans-serif;font-weight:700;line-height:1;letter-spacing:.01em}
+h1{font-size:clamp(44px,9vw,64px);margin:.2em 0 .15em}
+h2{font-size:32px;margin:1.6em 0 .35em}
+p,li{max-width:66ch}
+ul{padding-inline-start:1.2em}
+a{color:var(--blue);text-underline-offset:3px}
+.meta{color:var(--mute);font-size:15px}
+.lead{font-size:19px}
+.box{border:2px solid var(--ink);border-radius:14px;padding:14px 18px;margin:18px 0;box-shadow:4px 4px 0 var(--red)}
+.box h2{margin-top:.3em}
+.langs{display:flex;gap:10px;margin-bottom:8px}
+.langs a{font-weight:600;border:1.5px solid var(--ink);border-radius:999px;padding:2px 14px;text-decoration:none;color:var(--ink)}
+hr{border:0;border-top:2px dashed var(--rule);margin:56px 0}
+.app{display:flex;gap:16px;align-items:center;border-top:2px solid var(--rule);padding:18px 0}
+.app img{width:64px;height:64px;border-radius:16px}
+.app b{font-size:19px}
+footer{margin-top:48px;color:var(--mute);font-size:14px}
